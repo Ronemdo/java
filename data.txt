@@ -1,0 +1,6 @@
+STT HoTen DiemTB
+1 Nguyen Nhat Nam 9.0
+2 Nguyen Nhat Nam2 8.5
+3 Nguyen Nhat Nam3 4.2
+4 Nguyen Nhat Nam4 5.5
+5 Nguyen Nhat Nam5 7.8

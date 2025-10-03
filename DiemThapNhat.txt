@@ -1,0 +1,16 @@
+7 Lê Thiện Nam Báo chí truyền thông 8.0
+2 Nguyễn Nhật Nam Cơ khí 7.4
+6 Nguyễn Nhật Nhân Kinh tế 7.3
+10 Phạm Thiện Trung Cơ khí 6.3
+11 Phạm Bảo Trung Điện tử 6.1
+18 Nguyễn Thiện Trung Điện tử 5.7
+12 Nguyễn Nhật Nam CNTT 5.1
+14 Nguyễn Đình Nhân CNTT 5.0
+1 Hoàng Đình Luân CNTT 4.8
+13 Hồ Thiện Luân Báo chí truyền thông 4.5
+19 Nguyễn Đình Nam Cơ khí 4.4
+8 Hoàng Thiện Nhân Báo chí truyền thông 4.3
+3 Phạm Phi Trung Báo chí truyền thông 2.5
+5 Lê Đình Trung Báo chí truyền thông 1.3
+20 Nguyễn Thiện Nhân Cơ khí 1.3
+16 Hồ Phi Nam CNTT 0.8

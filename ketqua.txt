@@ -1,0 +1,5 @@
+NV1,Nguyễn Nhật Nam,chinhthuc,2
+NV2,Nguyễn Văn A,hopdong,3
+GV1,Trần Thị B,chinhthuc,4,12
+GV2,Trần Thị C,hopdong,1,10
+

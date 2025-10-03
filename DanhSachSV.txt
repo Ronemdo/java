@@ -1,0 +1,4 @@
+Họ Tên,Ngày Sinh,Tuổi,Điểm Trung Bình,Điểm Chữ,Xếp Loại
+Nguyễn Nhật Nam,14/09/2004,20,8.5,A,Giỏi
+Nguyễn Thiện Nhân,05/04/2013,12,7.5,B,Khá
+nam,14/09/2004,20,10.0,A,Giỏi
